@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="415" viewBox="0 0 980 415" role="img" aria-label="ShingleWatch terminal demo: 3 of 4 synthetic eval documents flagged for contamination">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-size: 14.5px; white-space: pre; }
+    .small { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-size: 13px; white-space: pre; }
+    .dim { fill: #7d8590; } .text { fill: #e6edf3; } .red { fill: #ff7b72; } .green { fill: #3fb950; } .amber { fill: #e3b341; } .purple { fill: #d2a8ff; } .blue { fill: #79c0ff; } .bold { font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="978" height="413" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M1 15 A14 14 0 0 1 15 1 H965 A14 14 0 0 1 979 15 V40 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="40" x2="979" y2="40" stroke="#30363d"/>
+  <circle cx="26" cy="20" r="6" fill="#ff5f57"/><circle cx="48" cy="20" r="6" fill="#febc2e"/><circle cx="70" cy="20" r="6" fill="#28c840"/>
+  <text x="490" y="25" text-anchor="middle" class="small" fill="#8b949e">shinglewatch — synthetic demo</text>
+  <text x="28" y="66" class="mono"><tspan class="blue bold">SHINGLEWATCH</tspan><tspan class="dim">  eval 4 docs | corpus 5 docs | k=8 word shingles</tspan></text>
+  <text x="28" y="87" class="mono"><tspan class="dim">MinHash/LSH: 128 hashes, 32 bands x 4 rows | thresholds: Jaccard &gt;= 0.50, containment &gt;= 0.50</tspan></text>
+  <text x="28" y="108" class="mono"><tspan class="text"></tspan></text>
+  <text x="28" y="129" class="mono"><tspan class="amber bold">CONTAMINATED  3 of 4 eval docs flagged</tspan><tspan class="text">  (1 verbatim, 1 near, 1 partial)  [########--]  75.0%</tspan></text>
+  <text x="28" y="150" class="mono"><tspan class="text"></tspan></text>
+  <text x="28" y="171" class="mono"><tspan class="text">  </tspan><tspan class="#ff7b72 bold">verbatim</tspan><tspan class="text">  eval-0001  containment 1.000  jaccard 1.000  </tspan><tspan class="dim">&lt;- </tspan><tspan class="blue">train-0002</tspan></text>
+  <text x="28" y="192" class="mono"><tspan class="dim">            evidence (8-gram): &quot;instruction tuning teaches a pretrained language model to&quot;</tspan></text>
+  <text x="28" y="213" class="mono"><tspan class="text">  </tspan><tspan class="#e3b341 bold">near</tspan><tspan class="text">      eval-0002  containment 0.864  jaccard 0.760  </tspan><tspan class="dim">&lt;- </tspan><tspan class="blue">train-0003</tspan></text>
+  <text x="28" y="234" class="mono"><tspan class="dim">            evidence (8-gram): &quot;chain of thought prompting asks a language model&quot;</tspan></text>
+  <text x="28" y="255" class="mono"><tspan class="text">  </tspan><tspan class="#d2a8ff bold">partial</tspan><tspan class="text">   eval-0003  containment 0.714  jaccard 0.375  </tspan><tspan class="dim">&lt;- </tspan><tspan class="blue">train-0001</tspan></text>
+  <text x="28" y="276" class="mono"><tspan class="dim">            evidence (8-gram): &quot;gradient clipping bounds the norm of each update&quot;</tspan></text>
+  <text x="28" y="297" class="mono"><tspan class="text"></tspan></text>
+  <text x="28" y="318" class="mono"><tspan class="green bold">CLEAN</tspan><tspan class="text">  1 eval doc: eval-0004</tspan></text>
+  <text x="28" y="339" class="mono"><tspan class="text"></tspan></text>
+  <text x="28" y="360" class="mono"><tspan class="dim">Signal, not proof: exact n-gram overlap and MinHash/LSH near-duplicates are checked;</tspan></text>
+  <text x="28" y="381" class="mono"><tspan class="dim">paraphrases, translations and reordered text are not detected.</tspan></text>
+</svg>
